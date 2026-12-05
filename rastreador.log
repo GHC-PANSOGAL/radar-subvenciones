@@ -1,0 +1,37 @@
+2026-12-05 12:59:16 INFO    rastreador.run: Ventana de rastreo: 2026-12-02 → 2026-12-05
+2026-12-05 12:59:23 INFO    rastreador.bdns: BDNS 2026-12-02 → 2026-12-05: 22 convocatorias candidatas
+2026-12-05 12:59:25 INFO    rastreador.boe: BOE 2026-12-02 → 2026-12-05: 0 anuncios relevantes
+2026-12-05 12:59:26 INFO    rastreador.rss: RSS IDAE                          10 elementos
+2026-12-05 12:59:26 INFO    rastreador.rss: RSS CDTI                          10 elementos
+2026-12-05 12:59:26 INFO    rastreador.rss: RSS BDNS convocatorias             0 elementos
+2026-12-05 12:59:29 INFO    rastreador.rss: RSS FENERCOM (Madrid)             10 elementos
+2026-12-05 12:59:31 INFO    rastreador.rss: RSS EVE (Euskadi)                 10 elementos
+2026-12-05 12:59:32 INFO    rastreador.rss: RSS FAEN (Asturias)                0 elementos
+2026-12-05 12:59:36 INFO    rastreador.rss: RSS IVACE (C. Valenciana)          0 elementos
+2026-12-05 12:59:37 INFO    rastreador.rss: RSS Institut Balear de l'Energia  24 elementos
+2026-12-05 12:59:37 INFO    rastreador.rss: RSS EREN / Energía CyL            10 elementos
+2026-12-05 12:59:39 INFO    rastreador.rss: RSS Gobierno de Canarias (noticias)  50 elementos
+2026-12-05 12:59:42 INFO    rastreador.rss: RSS JCCM noticias                  0 elementos
+2026-12-05 12:59:44 INFO    rastreador.rss: RSS PROCESA (Ceuta)               10 elementos
+2026-12-05 12:59:45 INFO    rastreador.rss: RSS BOCM                           0 elementos
+2026-12-05 12:59:46 INFO    rastreador.rss: RSS DOE (Extremadura)              0 elementos
+2026-12-05 12:59:47 INFO    rastreador.rss: RSS BOCYL                          1 elementos
+2026-12-05 12:59:47 INFO    rastreador.rss: RSS BOIB                          15 elementos
+2026-12-05 12:59:47 INFO    rastreador.placsp: PLACSP PLACSP pág.1: descargando…
+2026-12-05 12:59:53 INFO    rastreador.placsp: PLACSP PLACSP pág.1: 183 entries en 6 s (más antigua 2026-11-30), relevantes acumuladas 1
+2026-12-05 12:59:53 INFO    rastreador.placsp: PLACSP Plataformas CCAA pág.1: descargando…
+2026-12-05 13:00:00 INFO    rastreador.placsp: PLACSP Plataformas CCAA pág.1: 215 entries en 7 s (más antigua 2026-12-03), relevantes acumuladas 2
+2026-12-05 13:00:00 INFO    rastreador.placsp: PLACSP Plataformas CCAA pág.2: descargando…
+2026-12-05 13:00:20 INFO    rastreador.placsp: PLACSP Plataformas CCAA pág.2: 500 entries en 19 s (más antigua 2026-12-03), relevantes acumuladas 4
+2026-12-05 13:00:20 INFO    rastreador.placsp: PLACSP Plataformas CCAA pág.3: descargando…
+2026-12-05 13:00:34 INFO    rastreador.placsp: PLACSP Plataformas CCAA pág.3: 481 entries en 15 s (más antigua 2026-12-03), relevantes acumuladas 8
+2026-12-05 13:00:34 INFO    rastreador.placsp: PLACSP Plataformas CCAA pág.4: descargando…
+2026-12-05 13:00:49 INFO    rastreador.placsp: PLACSP Plataformas CCAA pág.4: 418 entries en 14 s (más antigua 2026-12-02), relevantes acumuladas 13
+2026-12-05 13:00:49 INFO    rastreador.avisos: Avisos: nada nuevo para aroman@pansogal.com
+2026-12-05 13:00:49 INFO    rastreador.avisos: Avisos: nada nuevo para carmelo@ghcneutral.com
+2026-12-05 13:00:50 INFO    rastreador.avisos: Avisos: nada nuevo para rebeca@pansogal.com
+2026-12-05 13:00:50 INFO    rastreador.avisos: Avisos: nada nuevo para rosario@pansogal.com
+2026-12-05 13:00:50 INFO    rastreador.avisos: Avisos: nada nuevo para sergio.gonzalez@pansogal.com
+2026-12-05 13:00:50 INFO    rastreador.run: Resúmenes pendientes: 0
+2026-12-05 13:01:02 INFO    rastreador.publicar: Panel publicado en https://ghc-pansogal.github.io/radar-subvenciones/ (rama gh-pages, reescrita)
+2026-12-05 13:01:02 INFO    rastreador.run: Panel generado: /home/runner/work/radar-subvenciones/radar-subvenciones/app/panel/index.html  (nuevas convocatorias: 0, licitaciones: 0, noticias: 0, resúmenes: 0, errores: 0)
