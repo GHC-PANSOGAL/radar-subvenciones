@@ -1,0 +1,77 @@
+2026-12-11 20:32:06 INFO    rastreador.run: Ventana de rastreo: 2026-12-08 → 2026-12-11
+2026-12-11 20:32:13 INFO    rastreador.bdns: BDNS 2026-12-08 → 2026-12-11: 21 convocatorias candidatas
+2026-12-11 20:32:14 INFO    rastreador.run: Nueva convocatoria 948139 [País Vasco] CUARTOS DE BOMBEO DEL SISTEMA GEOTERMIA EN ZORROTZAURRE
+2026-12-11 20:32:14 INFO    rastreador.run: Nueva convocatoria 947984 [Cataluña] CONVENIO REGULADOR DE COLABORACIÓN Y CONCESIÓN DE SUBVENCIÓN CON LA COMUNIDAD ENERGÉTICA L
+2026-12-11 20:32:16 INFO    rastreador.boe: BOE 2026-12-08 → 2026-12-11: 0 anuncios relevantes
+2026-12-11 20:32:17 INFO    rastreador.rss: RSS IDAE                          10 elementos
+2026-12-11 20:32:18 INFO    rastreador.rss: RSS CDTI                          10 elementos
+2026-12-11 20:32:18 INFO    rastreador.rss: RSS BDNS convocatorias             0 elementos
+2026-12-11 20:32:20 INFO    rastreador.rss: RSS FENERCOM (Madrid)             10 elementos
+2026-12-11 20:32:23 INFO    rastreador.rss: RSS EVE (Euskadi)                 10 elementos
+2026-12-11 20:32:24 INFO    rastreador.rss: RSS FAEN (Asturias)                0 elementos
+2026-12-11 20:32:27 INFO    rastreador.rss: RSS IVACE (C. Valenciana)          0 elementos
+2026-12-11 20:32:28 INFO    rastreador.rss: RSS Institut Balear de l'Energia  25 elementos
+2026-12-11 20:32:28 INFO    rastreador.rss: RSS EREN / Energía CyL            10 elementos
+2026-12-11 20:32:30 INFO    rastreador.rss: RSS Gobierno de Canarias (noticias)  50 elementos
+2026-12-11 20:32:33 INFO    rastreador.rss: RSS JCCM noticias                  0 elementos
+2026-12-11 20:32:36 INFO    rastreador.rss: RSS PROCESA (Ceuta)               10 elementos
+2026-12-11 20:32:36 INFO    rastreador.rss: RSS BOCM                           0 elementos
+2026-12-11 20:32:37 INFO    rastreador.rss: RSS DOE (Extremadura)              0 elementos
+2026-12-11 20:32:38 INFO    rastreador.rss: RSS BOCYL                          1 elementos
+2026-12-11 20:32:39 INFO    rastreador.rss: RSS BOIB                          14 elementos
+2026-12-11 20:32:39 INFO    rastreador.placsp: PLACSP PLACSP pág.1: descargando…
+2026-12-11 20:33:40 INFO    rastreador.placsp: PLACSP PLACSP pág.1: 476 entries en 61 s (más antigua 2026-12-11), relevantes acumuladas 9
+2026-12-11 20:33:40 INFO    rastreador.placsp: PLACSP PLACSP pág.2: descargando…
+2026-12-11 20:34:42 INFO    rastreador.placsp: PLACSP PLACSP pág.2: 500 entries en 62 s (más antigua 2026-12-11), relevantes acumuladas 15
+2026-12-11 20:34:42 INFO    rastreador.placsp: PLACSP PLACSP pág.3: descargando…
+2026-12-11 20:36:12 INFO    rastreador.placsp: PLACSP PLACSP pág.3: 498 entries en 90 s (más antigua 2026-12-11), relevantes acumuladas 21
+2026-12-11 20:36:12 INFO    rastreador.placsp: PLACSP PLACSP pág.4: descargando…
+2026-12-11 20:36:58 INFO    rastreador.placsp: PLACSP PLACSP pág.4: 498 entries en 46 s (más antigua 2026-12-11), relevantes acumuladas 23
+2026-12-11 20:36:58 INFO    rastreador.placsp: PLACSP PLACSP pág.5: descargando…
+2026-12-11 20:38:01 INFO    rastreador.placsp: PLACSP PLACSP pág.5: 500 entries en 63 s (más antigua 2026-12-11), relevantes acumuladas 25
+2026-12-11 20:38:01 INFO    rastreador.placsp: PLACSP PLACSP pág.6: descargando…
+2026-12-11 20:38:50 INFO    rastreador.placsp: PLACSP PLACSP pág.6: 500 entries en 49 s (más antigua 2026-12-11), relevantes acumuladas 27
+2026-12-11 20:38:50 INFO    rastreador.placsp: PLACSP PLACSP pág.7: descargando…
+2026-12-11 20:39:42 INFO    rastreador.placsp: PLACSP PLACSP pág.7: 497 entries en 52 s (más antigua 2026-12-10), relevantes acumuladas 32
+2026-12-11 20:39:42 INFO    rastreador.placsp: PLACSP PLACSP pág.8: descargando…
+2026-12-11 20:40:43 INFO    rastreador.placsp: PLACSP PLACSP pág.8: 500 entries en 62 s (más antigua 2026-12-10), relevantes acumuladas 33
+2026-12-11 20:40:43 INFO    rastreador.placsp: PLACSP Plataformas CCAA pág.1: descargando…
+2026-12-11 20:40:56 INFO    rastreador.placsp: PLACSP Plataformas CCAA pág.1: 218 entries en 13 s (más antigua 2026-12-03), relevantes acumuladas 34
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Andalucía] Contrato de suministro e instalación de máquina de climatización para el comedor del C.E.I
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Extremadura] Contrato de servicio de vigilancia y seguridad de la sede definitiva del Centro Ibérico de
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Canarias] Servicio de mantenimiento preventivo y correctivo de plantas fotovoltaicas de generación d
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Andalucía] Ejecución de las obras correspondientes a la actuación denominada «Instalación de Placas F
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Comunidad Valenciana] Servicios de dirección de obra, dirección de ejecución de obra y coordinación de seguridad
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Andalucía] La prestación del servicio de representación en el mercado eléctrico para la venta de los 
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Extremadura] Instalación fotovoltaica de autoconsumo gimnasio municipal. Plan provincial de autoconsumo
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Extremadura] Suministro, instalación y puesta en marcha de torre de refrigeración y enfriadora de agua 
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Comunidad Valenciana] Suministro sucesivo de material y equipos de calefacción, agua caliente sanitaria, energía
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Comunidad Valenciana] Servicio de instalación de cuadros eléctricos, complementos eléctricos e iluminación para 
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Castilla y León] Suministro, entrega e instalación de varios sistemas de climatización en la Universidad de
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Canarias] Rehabilitación energética 3 grup. de vvdas protegidas de promoción pública, 36 Vvdas. La E
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Región de Murcia] Servicio de mantenimiento de los aparatos de climatización Pn 5,5 Kw en el Acuartelamiento
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Comunidad de Madrid] Suministro e instalación de una planta enfriadora de agua (chiller) de alta precisión y de
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Baleares] Suministro de baterías de 12V y accesorios para la flota de vehículos y equipos auxiliares
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Andalucía] Contratación de Trabajos de Climatización y Ventilación en el Teatro El Jardinito de Cabra
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [None] Suministro de energía eléctrica en infraestructuras gestionadas por la Sociedad Mercantil 
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Andalucía] Servicio de mantenimiento de Climatización y Baja Tensión del ACC de Sevilla, CATS y sus i
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Canarias] Servicio de iluminación, sonido, audiovisuales, infraestructuras, instalaciones eléctricas
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Asturias] Suministro de baterías y suplementos para baterías de acero inoxidable para contadores de 
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Comunidad de Madrid] [UT4] Suministro de equipos de climatización y ventilación para el proyecto de rehabilitac
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Canarias] Suministro e instalación accesoria de ventanas para la eficiencia energética del edificio 
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Aragón] Acondicionamiento y Climatización Gimnasio Municipal, financiado con el programa PLUS 2026
+2026-12-11 20:40:56 INFO    rastreador.run: Nueva licitación [Comunidad Valenciana] Obras de mejora de la producción y distribución del sistema de climatización del edificio 
+2026-12-11 20:40:59 INFO    rastreador.avisos: Aviso enviado a aroman@pansogal.com: 1 convocatorias, 4 licitaciones (enviado)
+2026-12-11 20:40:59 INFO    rastreador.avisos: Avisos: nada nuevo para carmelo@ghcneutral.com
+2026-12-11 20:41:01 INFO    rastreador.avisos: Aviso enviado a rebeca@pansogal.com: 2 convocatorias, 21 licitaciones (enviado)
+2026-12-11 20:41:02 INFO    rastreador.avisos: Avisos: nada nuevo para rosario@pansogal.com
+2026-12-11 20:41:04 INFO    rastreador.avisos: Aviso enviado a sergio.gonzalez@pansogal.com: 1 convocatorias, 4 licitaciones (enviado)
+2026-12-11 20:41:04 INFO    rastreador.run: Avisos por correo enviados: 3
+2026-12-11 20:41:04 INFO    rastreador.run: Resúmenes pendientes: 2
+2026-12-11 20:41:04 INFO    rastreador.run: Resumen 1/2: CONVENIO REGULADOR DE COLABORACIÓN Y CONCESIÓN DE SUBVENCIÓN CON LA CO
+2026-12-11 20:41:54 INFO    rastreador.resumen: Gemini: usando el modelo gemini-3.8-flash
+2026-12-11 20:42:50 INFO    rastreador.resumen: Verificación de 947984: confianza media → baja
+2026-12-11 20:42:57 INFO    rastreador.run: Resumen 2/2: CUARTOS DE BOMBEO DEL SISTEMA GEOTERMIA EN ZORROTZAURRE
+2026-12-11 20:44:03 INFO    rastreador.resumen: Verificación de 948139: confianza media → media
+2026-12-11 20:44:21 INFO    rastreador.publicar: Panel publicado en https://ghc-pansogal.github.io/radar-subvenciones/ (rama gh-pages, reescrita)
+2026-12-11 20:44:21 INFO    rastreador.run: Panel generado: /home/runner/work/radar-subvenciones/radar-subvenciones/app/panel/index.html  (nuevas convocatorias: 2, licitaciones: 24, noticias: 2, resúmenes: 2, errores: 0)
