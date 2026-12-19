@@ -1,0 +1,34 @@
+2026-12-19 09:53:50 INFO    rastreador.run: Ventana de rastreo: 2026-12-16 → 2026-12-19
+2026-12-19 09:53:57 INFO    rastreador.bdns: BDNS 2026-12-16 → 2026-12-19: 19 convocatorias candidatas
+2026-12-19 09:53:59 INFO    rastreador.boe: BOE 2026-12-16 → 2026-12-19: 3 anuncios relevantes
+2026-12-19 09:54:00 INFO    rastreador.rss: RSS IDAE                          10 elementos
+2026-12-19 09:54:00 INFO    rastreador.rss: RSS CDTI                          10 elementos
+2026-12-19 09:54:00 INFO    rastreador.rss: RSS BDNS convocatorias             0 elementos
+2026-12-19 09:54:01 INFO    rastreador.rss: RSS FENERCOM (Madrid)             10 elementos
+2026-12-19 09:54:02 INFO    rastreador.rss: RSS EVE (Euskadi)                  0 elementos
+2026-12-19 09:54:04 INFO    rastreador.rss: RSS FAEN (Asturias)                0 elementos
+2026-12-19 09:54:06 INFO    rastreador.rss: RSS IVACE (C. Valenciana)          0 elementos
+2026-12-19 09:54:07 INFO    rastreador.rss: RSS Institut Balear de l'Energia   0 elementos
+2026-12-19 09:54:07 INFO    rastreador.rss: RSS EREN / Energía CyL            10 elementos
+2026-12-19 09:54:10 INFO    rastreador.rss: RSS Gobierno de Canarias (noticias)  50 elementos
+2026-12-19 09:54:14 INFO    rastreador.rss: RSS JCCM noticias                  0 elementos
+2026-12-19 09:55:19 WARNING rastreador: GET https://procesa.es/feed/ falló tras 2 intentos: HTTPSConnectionPool(host='procesa.es', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='procesa.es', port=443) at 0x7f4b16e3d0d0>, 'Connection to procesa.es timed out. (connect timeout=30)'))
+2026-12-19 09:55:19 INFO    rastreador.rss: RSS PROCESA (Ceuta)                0 elementos
+2026-12-19 09:55:20 INFO    rastreador.rss: RSS BOCM                           0 elementos
+2026-12-19 09:55:20 INFO    rastreador.rss: RSS DOE (Extremadura)              0 elementos
+2026-12-19 09:55:21 INFO    rastreador.rss: RSS BOCYL                          1 elementos
+2026-12-19 09:55:22 INFO    rastreador.rss: RSS BOIB                          14 elementos
+2026-12-19 09:55:22 INFO    rastreador.placsp: PLACSP PLACSP pág.1: descargando…
+2026-12-19 09:55:43 WARNING rastreador.placsp: PLACSP fallo leyendo https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom: HTTPSConnectionPool(host='contrataciondelestado.es', port=443): Max retries exceeded with url: /sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom (Caused by ConnectTimeoutError(<HTTPSConnection(host='contrataciondelestado.es', port=443) at 0x7f4b16e3c2f0>, 'Connection to contrataciondelestado.es timed out. (connect timeout=20)'))
+2026-12-19 09:55:43 INFO    rastreador.placsp: PLACSP PLACSP pág.1: 0 entries en 20 s (más antigua None), relevantes acumuladas 0
+2026-12-19 09:55:43 INFO    rastreador.placsp: PLACSP Plataformas CCAA pág.1: descargando…
+2026-12-19 09:56:03 WARNING rastreador.placsp: PLACSP fallo leyendo https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores.atom: HTTPSConnectionPool(host='contrataciondelestado.es', port=443): Max retries exceeded with url: /sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores.atom (Caused by ConnectTimeoutError(<HTTPSConnection(host='contrataciondelestado.es', port=443) at 0x7f4b170c5190>, 'Connection to contrataciondelestado.es timed out. (connect timeout=20)'))
+2026-12-19 09:56:03 INFO    rastreador.placsp: PLACSP Plataformas CCAA pág.1: 0 entries en 20 s (más antigua None), relevantes acumuladas 0
+2026-12-19 09:56:03 INFO    rastreador.avisos: Avisos: nada nuevo para aroman@pansogal.com
+2026-12-19 09:56:03 INFO    rastreador.avisos: Avisos: nada nuevo para carmelo@ghcneutral.com
+2026-12-19 09:56:03 INFO    rastreador.avisos: Avisos: nada nuevo para rebeca@pansogal.com
+2026-12-19 09:56:03 INFO    rastreador.avisos: Avisos: nada nuevo para rosario@pansogal.com
+2026-12-19 09:56:03 INFO    rastreador.avisos: Avisos: nada nuevo para sergio.gonzalez@pansogal.com
+2026-12-19 09:56:03 INFO    rastreador.run: Resúmenes pendientes: 0
+2026-12-19 09:56:13 INFO    rastreador.publicar: Panel publicado en https://ghc-pansogal.github.io/radar-subvenciones/ (rama gh-pages, reescrita)
+2026-12-19 09:56:13 INFO    rastreador.run: Panel generado: /home/runner/work/radar-subvenciones/radar-subvenciones/app/panel/index.html  (nuevas convocatorias: 0, licitaciones: 0, noticias: 1, resúmenes: 0, errores: 0)
