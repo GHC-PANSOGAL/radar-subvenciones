@@ -1,0 +1,50 @@
+2027-01-02 11:08:21 INFO    rastreador.run: Ventana de rastreo: 2026-12-30 → 2027-01-02
+2027-01-02 11:08:28 INFO    rastreador.bdns: BDNS 2026-12-30 → 2027-01-02: 13 convocatorias candidatas
+2027-01-02 11:08:29 INFO    rastreador.boe: BOE 2026-12-30 → 2027-01-02: 1 anuncios relevantes
+2027-01-02 11:08:30 INFO    rastreador.rss: RSS IDAE                          10 elementos
+2027-01-02 11:08:31 INFO    rastreador.rss: RSS CDTI                          10 elementos
+2027-01-02 11:08:31 INFO    rastreador.rss: RSS BDNS convocatorias             0 elementos
+2027-01-02 11:08:33 INFO    rastreador.rss: RSS FENERCOM (Madrid)             10 elementos
+2027-01-02 11:08:33 INFO    rastreador.rss: RSS EVE (Euskadi)                 10 elementos
+2027-01-02 11:08:36 INFO    rastreador.rss: RSS FAEN (Asturias)                0 elementos
+2027-01-02 11:08:37 INFO    rastreador.rss: RSS IVACE (C. Valenciana)          0 elementos
+2027-01-02 11:08:38 INFO    rastreador.rss: RSS Institut Balear de l'Energia  25 elementos
+2027-01-02 11:08:38 INFO    rastreador.rss: RSS EREN / Energía CyL            10 elementos
+2027-01-02 11:08:40 INFO    rastreador.rss: RSS Gobierno de Canarias (noticias)  50 elementos
+2027-01-02 11:08:43 INFO    rastreador.rss: RSS JCCM noticias                  0 elementos
+2027-01-02 11:08:45 INFO    rastreador.rss: RSS PROCESA (Ceuta)               10 elementos
+2027-01-02 11:08:46 INFO    rastreador.rss: RSS BOCM                           0 elementos
+2027-01-02 11:08:47 INFO    rastreador.rss: RSS DOE (Extremadura)              0 elementos
+2027-01-02 11:08:47 INFO    rastreador.rss: RSS BOCYL                          1 elementos
+2027-01-02 11:08:48 INFO    rastreador.rss: RSS BOIB                          13 elementos
+2027-01-02 11:08:48 INFO    rastreador.placsp: PLACSP PLACSP pág.1: descargando…
+2027-01-02 11:08:55 INFO    rastreador.placsp: PLACSP PLACSP pág.1: 61 entries en 7 s (más antigua 2026-12-31), relevantes acumuladas 1
+2027-01-02 11:08:55 INFO    rastreador.placsp: PLACSP PLACSP pág.2: descargando…
+2027-01-02 11:09:26 INFO    rastreador.placsp: PLACSP PLACSP pág.2: 499 entries en 32 s (más antigua 2026-12-30), relevantes acumuladas 1
+2027-01-02 11:09:26 INFO    rastreador.placsp: PLACSP Plataformas CCAA pág.1: descargando…
+2027-01-02 11:09:33 INFO    rastreador.placsp: PLACSP Plataformas CCAA pág.1: 121 entries en 7 s (más antigua 2026-12-31), relevantes acumuladas 3
+2027-01-02 11:09:33 INFO    rastreador.placsp: PLACSP Plataformas CCAA pág.2: descargando…
+2027-01-02 11:09:41 INFO    rastreador.placsp: PLACSP Plataformas CCAA pág.2: 375 entries en 8 s (más antigua 2026-12-30), relevantes acumuladas 6
+2027-01-02 11:09:41 INFO    rastreador.avisos: Avisos: nada nuevo para aroman@pansogal.com
+2027-01-02 11:09:41 INFO    rastreador.avisos: Avisos: nada nuevo para carmelo@ghcneutral.com
+2027-01-02 11:09:42 INFO    rastreador.avisos: Avisos: nada nuevo para rebeca@pansogal.com
+2027-01-02 11:09:42 INFO    rastreador.avisos: Avisos: nada nuevo para rosario@pansogal.com
+2027-01-02 11:09:42 INFO    rastreador.avisos: Avisos: nada nuevo para sergio.gonzalez@pansogal.com
+2027-01-02 11:09:42 INFO    rastreador.run: Resúmenes pendientes: 3
+2027-01-02 11:09:42 INFO    rastreador.run: Resumen 1/3: fomento de instalaciones de energia solar fotovoltaica y microeólica d
+2027-01-02 11:10:36 INFO    rastreador.resumen: Gemini: usando el modelo gemini-3.8-flash
+2027-01-02 11:11:35 INFO    rastreador.resumen: Verificación de 952173: confianza media → media
+2027-01-02 11:11:42 INFO    rastreador.run: Resumen 2/3: Convocatoria de subvenciones para el uso de Energías Renovables y para
+2027-01-02 11:13:30 INFO    rastreador.resumen: Verificación de 953429: confianza media → media
+2027-01-02 11:13:37 INFO    rastreador.run: Resumen 3/3: Ayudas a explotaciones agropecuarias para la transición energética 202
+2027-01-02 11:15:09 WARNING rastreador.resumen: Gemini gemini-3.8-flash: no se ha podido conectar (ReadTimeout)
+2027-01-02 11:15:09 WARNING rastreador.resumen: Gemini: gemini-3.8-flash no ha respondido (sin respuesta); se prueba el siguiente.
+2027-01-02 11:15:09 WARNING rastreador.resumen: Gemini gemini-3.5-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later
+2027-01-02 11:15:09 WARNING rastreador.resumen: Gemini: gemini-3.5-flash no ha respondido (503); se prueba el siguiente.
+2027-01-02 11:15:13 WARNING rastreador.resumen: Gemini gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later
+2027-01-02 11:15:13 WARNING rastreador.resumen: Gemini: gemini-flash-latest no ha respondido (503); se prueba el siguiente.
+2027-01-02 11:15:13 WARNING rastreador.resumen: Gemini: ninguno de los modelos ['gemini-3.8-flash', 'gemini-3.5-flash', 'gemini-flash-latest'] ha respondido.
+2027-01-02 11:15:13 WARNING rastreador.resumen: Resumen LLM no disponible para 952926; se usa resumen básico
+2027-01-02 11:15:14 WARNING rastreador.run: 1 de 3 resúmenes han salido en modo básico.
+2027-01-02 11:15:25 INFO    rastreador.publicar: Panel publicado en https://ghc-pansogal.github.io/radar-subvenciones/ (rama gh-pages, reescrita)
+2027-01-02 11:15:25 INFO    rastreador.run: Panel generado: /home/runner/work/radar-subvenciones/radar-subvenciones/app/panel/index.html  (nuevas convocatorias: 0, licitaciones: 0, noticias: 0, resúmenes: 3, errores: 0)
